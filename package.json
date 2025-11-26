@@ -17,19 +17,19 @@
   "dependencies": {
     "@nestjs/common": "^6.0.5",
     "@nestjs/core": "^6.0.5",
-    "@nestjs/passport": "^6.0.0",
+    "@nestjs/passport": "^6.2.0",
     "@nestjs/platform-express": "^6.0.5",
-    "@nestjs/typeorm": "^6.0.0",
+    "@nestjs/typeorm": "^6.3.4",
     "bcryptjs": "^3.0.2",
     "cors": "^2.8.5",
     "dotenv": "^6.2.0",
     "express": "^4.18.0",
-    "passport": "^0.4.0",
+    "passport": "^0.4.1",
     "passport-jwt": "^4.0.0",
     "pg": "^8.16.3",
     "reflect-metadata": "^0.1.12",
     "rxjs": "^6.2.2",
-    "typeorm": "^0.2.24"
+    "typeorm": "^0.2.45"
   },
   "devDependencies": {
     "@nestjs/testing": "^6.0.5",
@@ -40,6 +40,7 @@
     "@types/jest": "^23.3.1",
     "@types/mongoose": "^5.3.15",
     "@types/node": "^18.0.0",
+    "@types/passport": "^1.0.17",
     "@types/passport-jwt": "^3.0.1",
     "@types/pg": "^7.14.11",
     "@types/supertest": "^2.0.5",
